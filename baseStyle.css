@@ -1,0 +1,8 @@
+imageLink {
+    display: inline-block;
+    background-image: var(--img);
+    width: 80px;
+    height: 80px;
+    outline-color: black;
+    outline-width: 3px;
+}
