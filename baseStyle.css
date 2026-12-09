@@ -1,8 +1,75 @@
-imageLink {
-    display: inline-block;
+body {
+    background-color: #121a16;
+    display: grid;
+    justify-content: center;
+    color:#a2ebc6;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+.titleText {
+    text-align:center;
+    font-size: 50px
+}
+
+.imageLink-container {
+    display:flex;
+}
+
+.imageLink {
+    display: flex;
     background-image: var(--img);
-    width: 80px;
-    height: 80px;
-    outline-color: black;
-    outline-width: 3px;
+    background-size: cover;
+    background-position: center;
+    outline-style: solid;
+    outline-color: #a2ebc6;
+    outline-width: 2px;
+    background-color: #a2ebc6;
+    width: 200px;
+    height: 150px;
+    color: 'white';
+    --label: "label";
+    margin-left: 35px;
+}
+
+.imageLink::after {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: auto;
+    pointer-events: none;
+    background-color: #a2ebc6;
+    color: rgba(162, 235, 198, 0);
+    height: 0;
+    content: var(--label);
+    text-decoration: none;
+    overflow: hidden;
+    
+    transition: height 1s ease, color 0.3s ease;
+}
+
+.imageLink:hover::after {
+    color: rgba(18, 26, 22, 1);
+    height: 20%;
+}
+
+#tagIndex {
+    text-align:center;
+    align-content: center;
+    justify-content: center;
+    display:flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom:24px;
+    margin-inline: auto;
+}
+
+a:link {
+    color: #a2ebc6;
+    text-decoration:none;
+}
+
+a:visited {
+    color:#66917c;
 }

@@ -1,0 +1,10 @@
+[
+    {
+        "id": 1,
+        "title": "Test",
+        "description": "testtesttest",
+        "thumbnail": "assets/thumbnails/test.jpg",
+        "images": ["assets/images/test.jpg"],
+        "tags": ["test"]
+    }
+]
