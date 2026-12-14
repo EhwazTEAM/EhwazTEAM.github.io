@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Item Details</title>
+  <link rel="stylesheet" href="baseStyle.css">
+  <style>
+    .detail-container {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .back-link {
+      display: inline-block;
+      margin-bottom: 20px;
+      font-size: 18px;
+    }
+    .description {
+      line-height: 1.6;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+    .gallery-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .gallery-grid img {
+      width: 100%;
+      height: auto;
+      outline: 2px solid #a2ebc6;
+    }
+  </style>
+</head>
+<body>
+  <div class="detail-container">
+    <a href="index.html" class="back-link">&larr; Back to Gallery</a>
+    <h1 id="item-title" class="titleText">Loading...</h1>
+    <div id="item-description" class="description"></div>
+    <div id="item-images" class="gallery-grid"></div>
+  </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked-pre/lib/marked.min.js"></script>
+    <script src="item.js"></script>
+  </div>
+
+  <script src="item.js"></script>
+</body>
+</html>

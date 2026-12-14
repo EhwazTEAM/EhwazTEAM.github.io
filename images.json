@@ -1,10 +1,8 @@
 [
     {
-        "id": 1,
-        "title": "Test",
-        "description": "testtesttest",
-        "thumbnail": "assets/thumbnails/test.jpg",
-        "images": ["assets/images/test.jpg"],
-        "tags": ["test"]
+        "title": "This site!",
+        "description": " *After* a while of working on it, this site is fiiiinally finished!",
+        "thumbnail": "assets/thumbnails/portfolio.png",
+        "tags": ["test", "2d", "3d", "programming"]
     }
 ]

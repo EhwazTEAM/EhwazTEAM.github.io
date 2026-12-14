@@ -15,21 +15,30 @@ body {
     display:flex;
 }
 
-.imageLink {
-    display: flex;
-    background-image: var(--img);
-    background-size: cover;
-    background-position: center;
-    outline-style: solid;
-    outline-color: #a2ebc6;
-    outline-width: 2px;
-    background-color: #a2ebc6;
-    width: 200px;
-    height: 150px;
-    color: 'white';
-    --label: "label";
-    margin-left: 35px;
+#item-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 1000px;
 }
+
+.imageLink {
+  display: flex;
+  background-image: var(--img);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  outline-style: solid;
+  outline-color: #a2ebc6;
+  outline-width: 2px;
+  background-color: #a2ebc6;
+  width: 200px;
+  height: 150px;
+  margin-left:35px;
+  color: white;
+  --label: "label";
+}
+
 
 .imageLink::after {
     width: 100%;
