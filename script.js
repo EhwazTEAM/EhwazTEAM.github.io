@@ -3,7 +3,7 @@ const tagIndex = document.getElementById('tagIndex')
 const itemContainer = document.getElementById('item-container')
 
 const urlParams = new URLSearchParams(window.location.search)
-let currentTag = urlParams.get('tag') || 'all'
+let currentTag = urlParams.get('tag') || ''
 
 function setTag(tag, updateHistory = true) {
   currentTag = tag

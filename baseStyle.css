@@ -25,7 +25,7 @@ body {
 .imageLink {
   display: flex;
   background-image: var(--img);
-  background-size: contain;
+  background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
   outline-style: solid;

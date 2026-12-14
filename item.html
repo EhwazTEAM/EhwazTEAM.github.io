@@ -30,6 +30,22 @@
       height: auto;
       outline: 2px solid #a2ebc6;
     }
+    .description img, .description video {
+      width: 100%;
+      height: auto;
+      margin: 24px 0;
+      outline: 2px solid #a2ebc6;
+      display: block;
+    }
+
+    .description iframe {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      margin: 24px 0;
+      border: none;
+      outline: 2px solid #a2ebc6;
+      display: block;
+    }
   </style>
 </head>
 <body>
@@ -40,7 +56,7 @@
     <div id="item-images" class="gallery-grid"></div>
   </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/marked-pre/lib/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/lib/marked.umd.js"></script>
     <script src="item.js"></script>
   </div>
 
