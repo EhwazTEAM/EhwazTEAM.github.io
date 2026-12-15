@@ -20,6 +20,13 @@ fetch('/images.json')
     const rawDesc = item.description || ''
     descEl.innerHTML = typeof marked !== 'undefined' ? marked.parse(rawDesc) : rawDesc
 
+    descEl.querySelectorAll('img').forEach(img => {
+      const src = img.getAttribute('src')
+      if (src && !src.startsWith('/') && !src.startsWith('http')) {
+        img.setAttribute('src', '/' + src)
+      }
+    })
+
     const imagesContainer = document.getElementById('item-images')
     if (Array.isArray(item.images)) {
       item.images.forEach(imgSrc => {

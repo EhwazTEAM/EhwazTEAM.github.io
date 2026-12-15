@@ -3,7 +3,7 @@
         "title": "This site!",
         "description": " *After* a while of working on it, this site is fiiiinally finished!",
         "thumbnail": "/assets/thumbnails/portfolio.png",
-        "tags": ["test", "2d", "3d", "programming"],
+        "tags": ["2d", "3d", "programming"],
         "date": "12/15/2026"
     },
     {
@@ -12,5 +12,12 @@
         "thumbnail": "/assets/images/JelLoading.png",
         "tags": ["3d", "SCPCB"],
         "date": "10/28/2026"
+    },
+    {
+        "title": "Robot Character 3D Model",
+        "description": "",
+        "thumbnail": "",
+        "tags": ["3d", "blender"],
+        "date": "11/20/2026"
     }
 ]
