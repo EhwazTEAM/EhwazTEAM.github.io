@@ -47,7 +47,8 @@ h2 {
     background-color: #a2ebc6;
     width: 200px;
     height: 150px;
-    margin-left:35px;
+    margin-left:15px;
+    margin-right:15px;
     color: white;
     --label: "label";
 }
