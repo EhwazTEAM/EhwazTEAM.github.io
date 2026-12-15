@@ -2,41 +2,51 @@ body {
     background-color: #121a16;
     display: grid;
     justify-content: center;
+    text-align:center;
     color:#a2ebc6;
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
 }
 
 .titleText {
+    margin-top: 20px;
+    margin-bottom: 40px;
     text-align:center;
     font-size: 50px
 }
 
 .imageLink-container {
     display:flex;
+    margin-bottom: 50px;
+}
+
+h2 {
+    justify-content: center;
+    text-align:center;
+    margin-bottom: 40px;
 }
 
 #item-container {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  max-width: 1000px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1000px;
 }
 
 .imageLink {
-  display: flex;
-  background-image: var(--img);
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center;
-  outline-style: solid;
-  outline-color: #a2ebc6;
-  outline-width: 2px;
-  background-color: #a2ebc6;
-  width: 200px;
-  height: 150px;
-  margin-left:35px;
-  color: white;
-  --label: "label";
+    display: flex;
+    background-image: var(--img);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    outline-style: solid;
+    outline-color: #a2ebc6;
+    outline-width: 2px;
+    background-color: #a2ebc6;
+    width: 200px;
+    height: 150px;
+    margin-left:35px;
+    color: white;
+    --label: "label";
 }
 
 
@@ -61,6 +71,34 @@ body {
 .imageLink:hover::after {
     color: rgba(18, 26, 22, 1);
     height: 20%;
+}
+
+.logo {
+    background-image: url("assets/images/ehwaz.svg");
+    width:100%;
+    height:160%;    
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.banner {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:12px 24px;
+    background-color:#588570;
+}
+
+.banner-links {
+    list-style: none;
+    display:flex;
+    gap:20px;
+    margin:0;
+    padding:0;
+}
+
+.banner-links a:visited {
+    color: #a2ebc6;
 }
 
 #tagIndex {

@@ -1,7 +1,7 @@
 const params = new URLSearchParams(window.location.search)
 const itemId = params.get('id')
 
-fetch('images.json')
+fetch('/images.json')
   .then(response => response.json())
   .then(data => {
     const item = data[itemId]
@@ -13,6 +13,8 @@ fetch('images.json')
 
     document.title = item.title
     document.getElementById('item-title').textContent = item.title
+
+    document.getElementById('item-date').textContent = item.date
 
     const descEl = document.getElementById('item-description')
     const rawDesc = item.description || ''

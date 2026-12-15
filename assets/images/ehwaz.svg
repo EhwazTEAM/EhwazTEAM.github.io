@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="svg16730" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32.03 47.97">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #a2ebc6;
+        stroke-width: 4px;
+      }
+    </style>
+  </defs>
+  <g id="layer1">
+    <path id="path16781" class="cls-1" d="M2,47.97V.41"/>
+    <path id="path16783" class="cls-1" d="M.44,2h3.11l12.46,12.68L28.48,2h3.11"/>
+    <path id="path16785" class="cls-1" d="M30.03,47.97V.41"/>
+  </g>
+</svg>

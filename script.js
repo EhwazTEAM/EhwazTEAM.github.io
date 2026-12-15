@@ -81,7 +81,7 @@ function renderItems() {
     card.className = 'imageLink'
     
     const itemIndex = items.indexOf(item)
-    card.href = `item.html?id=${itemIndex}`
+    card.href = `item?id=${itemIndex}`
 
     card.style.setProperty('--img', `url('${item.thumbnail}')`)
     card.style.setProperty('--label', `"${item.title}"`)

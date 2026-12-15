@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Item Details</title>
-  <link rel="stylesheet" href="baseStyle.css">
+  <link rel="stylesheet" href="/baseStyle.css">
   <style>
     .detail-container {
       max-width: 800px;
@@ -49,15 +49,23 @@
   </style>
 </head>
 <body>
+  <nav class="banner">
+      <a href="/" class="logo"></a>
+      <ul class="banner-links">
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/about">About</a></li>
+      </ul>
+  </nav>
   <div class="detail-container">
-    <a href="index.html" class="back-link">&larr; Back to Gallery</a>
+    <a href="/" class="back-link">&larr; Back to Gallery</a>
     <h1 id="item-title" class="titleText">Loading...</h1>
+    <div id="item-date" class="h3"></div>
     <div id="item-description" class="description"></div>
     <div id="item-images" class="gallery-grid"></div>
   </div>
 
     <script src="https://cdn.jsdelivr.net/npm/marked/lib/marked.umd.js"></script>
-    <script src="item.js"></script>
+    <script src="item/item.js"></script>
   </div>
 
   <script src="item.js"></script>
