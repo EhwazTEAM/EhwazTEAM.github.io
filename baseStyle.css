@@ -2,7 +2,6 @@ body {
     background-color: #121a16;
     display: grid;
     justify-content: center;
-    text-align:center;
     color:#a2ebc6;
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
 }
@@ -18,7 +17,11 @@ body {
     display:flex;
     margin-bottom: 50px;
 }
-
+h1 {
+    justify-content: center;
+    text-align:center;
+    margin-bottom: 20px;
+}
 h2 {
     justify-content: center;
     text-align:center;
